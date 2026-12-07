@@ -14,7 +14,7 @@ library(tidyverse)
 data(package = 'palmerpenguins')
 
 
-# Mass vs flipper lenght for all species
+# Mass vs flipper lenght for all species plot
 
 mass_flipper <- ggplot(data = penguins, 
                        aes(x = flipper_length_mm,
