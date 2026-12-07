@@ -1,4 +1,7 @@
 
+# This is a trial script for the DIVERSE version control
+# workshop on github 🤖
+
 # install.packages("palmerpenguins")
 
 library(palmerpenguins)
