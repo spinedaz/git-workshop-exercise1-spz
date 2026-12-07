@@ -2,6 +2,10 @@
 # This is a trial script for the DIVERSE version control
 # workshop on github 🤖
 
+# I used the palmerpenguins package 🐧
+# Nice for science and statistic education
+# check it out here: https://allisonhorst.github.io/palmerpenguins/index.html
+
 # install.packages("palmerpenguins")
 
 library(palmerpenguins)
